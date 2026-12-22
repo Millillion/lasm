@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "about": "Lasm test evidence (scripts/evidence/page.mjs). \"ci\" holds what CI measured, read from the GitHub API at generatedAt; \"repository\" holds what is recorded in the repository and checked by CI on every change. Rendered as content/learn/test-evidence.md.",
-  "generatedAt": "2026-12-21T19:55:46.230Z",
+  "generatedAt": "2026-12-22T17:39:29.177Z",
   "repository": "Millillion/lasm",
-  "commit": "2488f2367b3eb9a00e8af0f0806dbfc24608b757",
+  "commit": "65266dd047ea32cd3c4533e081513bc5dae8b07b",
   "repository_facts": {
     "platformLevels": {
       "L0": "It builds",
@@ -303,7 +303,7 @@
     "quarantine": [],
     "quarantineHistory": {
       "days": 14,
-      "since": "2026-12-07",
+      "since": "2026-12-08",
       "commits": 0,
       "entries": []
     },
@@ -360,7 +360,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           },
           {
             "level": "L3",
@@ -374,20 +374,27 @@
       {
         "id": "bun-deno",
         "row": "Bun / Deno",
-        "level": "L1",
+        "level": "L0",
         "levels": {
           "L0": "holds",
-          "L1": "holds",
+          "L1": "does not hold",
           "L2": "does not hold",
           "L3": "no evidence yet"
         },
         "unmet": [
           {
+            "level": "L1",
+            "workflow": "bun-deno-published.yml",
+            "job": "^Published packages with Bun and Deno ",
+            "why": "Published packages with Bun and Deno darwin-arm64: cancelled",
+            "run": "https://github.com/Millillion/lasm/actions/runs/51112678124"
+          },
+          {
             "level": "L2",
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -407,7 +414,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -427,7 +434,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -447,7 +454,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -467,7 +474,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -501,7 +508,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           },
           {
             "level": "L2",
@@ -542,7 +549,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -562,7 +569,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -582,7 +589,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -602,7 +609,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -622,7 +629,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           }
         ]
       },
@@ -642,7 +649,7 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
           },
           {
             "level": "L3",
@@ -656,7 +663,7 @@
             "workflow": "dst-nightly.yml",
             "job": "^ledger on headless (Chromium|Firefox|WebKit), random seeds$",
             "why": "ledger on headless WebKit, random seeds: failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/50470353351"
+            "run": "https://github.com/Millillion/lasm/actions/runs/51033828041"
           }
         ]
       }
@@ -745,11 +752,11 @@
         "workflow": "ci-nightly.yml",
         "what": "the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress",
         "run": {
-          "id": 50452123528,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50452123528",
+          "id": 51000352721,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51000352721",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T06:45:06Z",
+          "date": "2026-12-22T07:56:47Z",
           "conclusion": "failure"
         }
       },
@@ -758,11 +765,11 @@
         "workflow": "nightly.yml",
         "what": "the upstream Lean suite and the ecosystem",
         "run": {
-          "id": 50851546175,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50851546175",
+          "id": 51090163469,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51090163469",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-21T17:11:35Z",
+          "date": "2026-12-22T15:06:12Z",
           "conclusion": "failure"
         }
       },
@@ -771,11 +778,11 @@
         "workflow": "differential.yml",
         "what": "60-minute differential campaigns, both profiles; macOS jobs",
         "run": {
-          "id": 50471876699,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50471876699",
+          "id": 51038510182,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51038510182",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T10:25:10Z",
+          "date": "2026-12-22T11:42:34Z",
           "conclusion": "failure"
         }
       },
@@ -784,11 +791,11 @@
         "workflow": "fuzz.yml",
         "what": "boundary fuzzing campaigns",
         "run": {
-          "id": 50488740048,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048",
+          "id": 51017390167,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T14:56:44Z",
+          "date": "2026-12-22T09:36:19Z",
           "conclusion": "failure"
         }
       },
@@ -797,11 +804,11 @@
         "workflow": "mutation.yml",
         "what": "mutation testing of every module",
         "run": {
-          "id": 50811287452,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452",
+          "id": 51062993512,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-21T14:24:56Z",
+          "date": "2026-12-22T14:14:02Z",
           "conclusion": "success"
         }
       },
@@ -810,11 +817,11 @@
         "workflow": "dst-nightly.yml",
         "what": "deterministic simulation of the example apps, random seeds",
         "run": {
-          "id": 50470353351,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351",
+          "id": 51033828041,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T09:55:14Z",
+          "date": "2026-12-22T10:58:46Z",
           "conclusion": "failure"
         }
       },
@@ -823,11 +830,11 @@
         "workflow": "bridge-verification.yml",
         "what": "host bridge: model and schedule fuzzing on four platforms",
         "run": {
-          "id": 50469437105,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50469437105",
+          "id": 51031240847,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51031240847",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T09:59:26Z",
+          "date": "2026-12-22T11:01:30Z",
           "conclusion": "success"
         }
       },
@@ -836,11 +843,11 @@
         "workflow": "tooling.yml",
         "what": "tooling metamorphic builds and fault injection",
         "run": {
-          "id": 50805324162,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50805324162",
+          "id": 51059654575,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51059654575",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-21T13:17:39Z",
+          "date": "2026-12-22T13:02:17Z",
           "conclusion": "success"
         }
       },
@@ -849,11 +856,11 @@
         "workflow": "folio-nightly.yml",
         "what": "Folio campaign",
         "run": {
-          "id": 50472109853,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50472109853",
+          "id": 51038988032,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51038988032",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T09:43:00Z",
+          "date": "2026-12-22T10:53:37Z",
           "conclusion": "success"
         }
       },
@@ -862,11 +869,11 @@
         "workflow": "porter-nightly.yml",
         "what": "Porter campaign",
         "run": {
-          "id": 50471702691,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50471702691",
+          "id": 51037627402,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51037627402",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T09:38:30Z",
+          "date": "2026-12-22T10:46:39Z",
           "conclusion": "success"
         }
       },
@@ -875,11 +882,11 @@
         "workflow": "tandem-nightly.yml",
         "what": "Tandem campaign",
         "run": {
-          "id": 50806875605,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50806875605",
+          "id": 51060744332,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51060744332",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-21T13:05:23Z",
+          "date": "2026-12-22T12:45:36Z",
           "conclusion": "success"
         }
       },
@@ -888,12 +895,12 @@
         "workflow": "installation-confidence.yml",
         "what": "cold installation on every platform",
         "run": {
-          "id": 50469141474,
-          "url": "https://github.com/Millillion/lasm/actions/runs/50469141474",
+          "id": 51030381867,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51030381867",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-19T09:39:27Z",
-          "conclusion": "success"
+          "date": "2026-12-22T10:28:13Z",
+          "conclusion": "failure"
         }
       },
       {
@@ -925,18 +932,36 @@
     ],
     "mutation": {
       "run": {
-        "id": 50811287452,
-        "url": "https://github.com/Millillion/lasm/actions/runs/50811287452",
+        "id": 51062993512,
+        "url": "https://github.com/Millillion/lasm/actions/runs/51062993512",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-21T14:24:56Z",
+        "date": "2026-12-22T14:14:02Z",
         "conclusion": "success"
       },
       "modules": [
         {
+          "name": "module (target-link)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664045825",
+          "module": "target-link",
+          "score": 91.2,
+          "mutants": 2184,
+          "threshold": 91
+        },
+        {
+          "name": "module (build-service)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664045847",
+          "module": "build-service",
+          "score": 94.3,
+          "mutants": 464,
+          "threshold": 94
+        },
+        {
           "name": "module (link-driver)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043357",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664045910",
           "module": "link-driver",
           "score": 93,
           "mutants": 3288,
@@ -945,431 +970,413 @@
         {
           "name": "module (host-bridge)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043361",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664045930",
           "module": "host-bridge",
-          "score": 96.8,
+          "score": 96.7,
           "mutants": 895,
           "threshold": 96
         },
         {
-          "name": "module (dev)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043362",
-          "module": "dev",
-          "score": 92,
-          "mutants": 1621,
-          "threshold": 91
-        },
-        {
-          "name": "module (build-service)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043375",
-          "module": "build-service",
-          "score": 94.3,
-          "mutants": 464,
-          "threshold": 94
-        },
-        {
-          "name": "module (tar)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043381",
-          "module": "tar",
-          "score": 90.6,
-          "mutants": 870,
-          "threshold": 90
-        },
-        {
-          "name": "module (notices)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043383",
-          "module": "notices",
-          "score": 91.5,
-          "mutants": 475,
-          "threshold": 91
-        },
-        {
-          "name": "module (application-sources)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043393",
-          "module": "application-sources",
-          "score": 85,
-          "mutants": 4006,
-          "threshold": 85
-        },
-        {
-          "name": "module (toolchains)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043399",
-          "module": "toolchains",
-          "score": 89.3,
-          "mutants": 1676,
-          "threshold": 89
-        },
-        {
-          "name": "module (init)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043411",
-          "module": "init",
-          "score": 97.7,
-          "mutants": 965,
-          "threshold": 97
-        },
-        {
-          "name": "module (target-link)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043414",
-          "module": "target-link",
-          "score": 91.1,
-          "mutants": 2184,
-          "threshold": 91
-        },
-        {
-          "name": "module (edge-glue)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043415",
-          "module": "edge-glue",
-          "score": 97.1,
-          "mutants": 1355,
-          "threshold": 97
-        },
-        {
-          "name": "module (downloads)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043444",
-          "module": "downloads",
-          "score": 89.8,
-          "mutants": 2408,
-          "threshold": 89
-        },
-        {
-          "name": "module (native-files)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043458",
-          "module": "native-files",
-          "score": 88.5,
-          "mutants": 1805,
-          "threshold": 88
-        },
-        {
-          "name": "module (serverless)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043486",
-          "module": "serverless",
-          "score": 89.8,
-          "mutants": 845,
-          "threshold": 88
-        },
-        {
-          "name": "module (edge-build)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043488",
-          "module": "edge-build",
-          "score": 90.1,
-          "mutants": 1200,
-          "threshold": 89
-        },
-        {
-          "name": "module (node-serve)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043505",
-          "module": "node-serve",
-          "score": 80.6,
-          "mutants": 392,
-          "threshold": 80
-        },
-        {
           "name": "module (ui-dom)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043519",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664045951",
           "module": "ui-dom",
           "score": 94.1,
           "mutants": 749,
           "threshold": 93
         },
         {
+          "name": "module (node-host)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664045968",
+          "module": "node-host",
+          "score": 86,
+          "mutants": 3801,
+          "threshold": 86
+        },
+        {
+          "name": "module (downloads)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046005",
+          "module": "downloads",
+          "score": 89.8,
+          "mutants": 2408,
+          "threshold": 89
+        },
+        {
+          "name": "module (init)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046016",
+          "module": "init",
+          "score": 97.7,
+          "mutants": 965,
+          "threshold": 97
+        },
+        {
+          "name": "module (application-sources)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046027",
+          "module": "application-sources",
+          "score": 85,
+          "mutants": 4006,
+          "threshold": 85
+        },
+        {
+          "name": "module (edge-glue)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046031",
+          "module": "edge-glue",
+          "score": 97.1,
+          "mutants": 1355,
+          "threshold": 97
+        },
+        {
+          "name": "module (native-files)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046051",
+          "module": "native-files",
+          "score": 88.5,
+          "mutants": 1804,
+          "threshold": 88
+        },
+        {
+          "name": "module (tar)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046061",
+          "module": "tar",
+          "score": 90.7,
+          "mutants": 871,
+          "threshold": 90
+        },
+        {
+          "name": "module (dev)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046064",
+          "module": "dev",
+          "score": 91.9,
+          "mutants": 1621,
+          "threshold": 91
+        },
+        {
+          "name": "module (notices)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046098",
+          "module": "notices",
+          "score": 91.5,
+          "mutants": 475,
+          "threshold": 91
+        },
+        {
+          "name": "module (serverless)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046113",
+          "module": "serverless",
+          "score": 89.8,
+          "mutants": 845,
+          "threshold": 88
+        },
+        {
           "name": "module (project-files)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043539",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046129",
           "module": "project-files",
           "score": 100,
           "mutants": 166,
           "threshold": 100
         },
         {
-          "name": "module (browser)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043550",
-          "module": "browser",
-          "score": 96.1,
-          "mutants": 1334,
-          "threshold": 96
-        },
-        {
-          "name": "module (node-host)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043554",
-          "module": "node-host",
-          "score": 86,
-          "mutants": 3800,
-          "threshold": 86
-        },
-        {
           "name": "module (application-output)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043572",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046159",
           "module": "application-output",
           "score": 92.2,
           "mutants": 2155,
           "threshold": 92
         },
         {
+          "name": "module (wasi-build)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046160",
+          "module": "wasi-build",
+          "score": 95.7,
+          "mutants": 937,
+          "threshold": 95
+        },
+        {
+          "name": "module (toolchains)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046173",
+          "module": "toolchains",
+          "score": 89.3,
+          "mutants": 1676,
+          "threshold": 89
+        },
+        {
+          "name": "module (browser)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046182",
+          "module": "browser",
+          "score": 96.1,
+          "mutants": 1334,
+          "threshold": 96
+        },
+        {
+          "name": "module (edge-build)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046189",
+          "module": "edge-build",
+          "score": 90.1,
+          "mutants": 1200,
+          "threshold": 89
+        },
+        {
           "name": "module (cli)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043607",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046813",
           "module": "cli",
           "score": 95.8,
           "mutants": 1722,
           "threshold": 95
         },
         {
-          "name": "module (wasi-build)",
+          "name": "module (node-serve)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50811287452/job/156810043691",
-          "module": "wasi-build",
-          "score": 95.7,
-          "mutants": 937,
-          "threshold": 95
+          "url": "https://github.com/Millillion/lasm/actions/runs/51062993512/job/157664046868",
+          "module": "node-serve",
+          "score": 80.6,
+          "mutants": 392,
+          "threshold": 80
         }
       ]
     },
     "fuzz": {
       "run": {
-        "id": 50488740048,
-        "url": "https://github.com/Millillion/lasm/actions/runs/50488740048",
+        "id": 51017390167,
+        "url": "https://github.com/Millillion/lasm/actions/runs/51017390167",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-19T14:56:44Z",
+        "date": "2026-12-22T09:36:19Z",
         "conclusion": "failure"
       },
       "targets": [
         {
           "name": "Fuzz dev-proxy",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509116",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595105",
           "seconds": 600,
-          "seed": 1096616167,
-          "runs": 441364,
+          "seed": 1625266286,
+          "runs": 275922,
           "ok": true
-        },
-        {
-          "name": "Fuzz lean-js-wire",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509162",
-          "seconds": 3600,
-          "seed": 1096616167,
-          "runs": 114145433,
-          "ok": true
-        },
-        {
-          "name": "Fuzz ui-decode",
-          "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509167",
-          "seconds": 3600,
-          "seed": 1096616167,
-          "runs": 292295,
-          "ok": false
-        },
-        {
-          "name": "Fuzz edge-request",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509175",
-          "seconds": 600,
-          "seed": 1096616167,
-          "runs": 50980,
-          "ok": true
-        },
-        {
-          "name": "Fuzz serverless-http",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509180",
-          "seconds": 3600,
-          "seed": 1096616167,
-          "runs": 1586922,
-          "ok": true
-        },
-        {
-          "name": "Fuzz ui-patch",
-          "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509185",
-          "seconds": 3600,
-          "seed": 1096616167,
-          "runs": null,
-          "ok": null
         },
         {
           "name": "Fuzz cli-arguments",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509188",
-          "seconds": 3600,
-          "seed": 1096616167,
-          "runs": 8896575,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595166",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 950687,
+          "ok": true
+        },
+        {
+          "name": "Fuzz edge-request",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595176",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 47764,
+          "ok": true
+        },
+        {
+          "name": "Fuzz ui-patch",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595190",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 341331,
           "ok": true
         },
         {
           "name": "Fuzz lasm-js-wire",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509190",
-          "seconds": 3600,
-          "seed": 1096616167,
-          "runs": 901430,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595200",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 45412,
+          "ok": true
+        },
+        {
+          "name": "Fuzz serverless-http",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595201",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 342664,
+          "ok": true
+        },
+        {
+          "name": "Fuzz project-files",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595238",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 144202,
+          "ok": true
+        },
+        {
+          "name": "Fuzz lean-js-wire",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595256",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 17060582,
           "ok": true
         },
         {
           "name": "Fuzz tar",
           "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509205",
-          "seconds": 3600,
-          "seed": 1096616167,
-          "runs": 135707,
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595273",
+          "seconds": 600,
+          "seed": 1625266286,
+          "runs": 22146,
           "ok": false
         },
         {
-          "name": "Fuzz project-files",
-          "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50488740048/job/155786509254",
+          "name": "Fuzz ui-decode",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51017390167/job/157508595308",
           "seconds": 600,
-          "seed": 1096616167,
-          "runs": 33038,
-          "ok": false
+          "seed": 1625266286,
+          "runs": 237700,
+          "ok": true
         }
       ]
     },
     "dst": {
       "run": {
-        "id": 50470353351,
-        "url": "https://github.com/Millillion/lasm/actions/runs/50470353351",
+        "id": 51033828041,
+        "url": "https://github.com/Millillion/lasm/actions/runs/51033828041",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-19T09:55:14Z",
+        "date": "2026-12-22T10:58:46Z",
         "conclusion": "failure"
       },
       "apps": [
         {
-          "name": "ledger, random seeds",
+          "name": "ledger on Cloudflare Workers (wrangler dev), random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351/job/155729806749",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041/job/157564512044",
           "phases": [
             {
-              "seeds": 11631,
-              "failing": 0
-            },
-            {
-              "seeds": 9516,
+              "seeds": 797,
               "failing": 0
             }
           ],
-          "seeds": 21147,
+          "seeds": 797,
           "failing": 0
         },
         {
           "name": "porter, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351/job/155729806754",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041/job/157564512061",
           "phases": [
             {
-              "seeds": 6022,
+              "seeds": 4343,
               "failing": 0
             },
             {
-              "seeds": 3157,
+              "seeds": 2243,
               "failing": 0
             }
           ],
-          "seeds": 9179,
+          "seeds": 6586,
+          "failing": 0
+        },
+        {
+          "name": "ledger on headless Chromium, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041/job/157564512103",
+          "phases": [
+            {
+              "seeds": 520,
+              "failing": 0
+            }
+          ],
+          "seeds": 520,
+          "failing": 0
+        },
+        {
+          "name": "ledger, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041/job/157564512127",
+          "phases": [
+            {
+              "seeds": 3589,
+              "failing": 0
+            },
+            {
+              "seeds": 2934,
+              "failing": 0
+            }
+          ],
+          "seeds": 6523,
           "failing": 0
         },
         {
           "name": "tandem, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351/job/155729806768",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041/job/157564512146",
           "phases": [
             {
-              "seeds": 256,
+              "seeds": 478,
               "failing": 0
             },
             {
-              "seeds": 166,
+              "seeds": 246,
               "failing": 0
             }
           ],
-          "seeds": 422,
+          "seeds": 724,
           "failing": 0
         },
         {
           "name": "ledger on headless WebKit, random seeds",
           "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351/job/155729806778"
-        },
-        {
-          "name": "ledger on headless Chromium, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351/job/155729806794",
-          "phases": [
-            {
-              "seeds": 527,
-              "failing": 0
-            }
-          ],
-          "seeds": 527,
-          "failing": 0
-        },
-        {
-          "name": "ledger on Cloudflare Workers (wrangler dev), random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351/job/155729806801",
-          "phases": [
-            {
-              "seeds": 660,
-              "failing": 0
-            }
-          ],
-          "seeds": 660,
-          "failing": 0
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041/job/157564512162"
         },
         {
           "name": "ledger on headless Firefox, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50470353351/job/155729806806",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51033828041/job/157564512187",
           "phases": [
             {
-              "seeds": 424,
+              "seeds": 435,
               "failing": 0
             }
           ],
-          "seeds": 424,
+          "seeds": 435,
           "failing": 0
         }
       ]
     },
     "differential": {
       "run": {
-        "id": 50471876699,
-        "url": "https://github.com/Millillion/lasm/actions/runs/50471876699",
+        "id": 51038510182,
+        "url": "https://github.com/Millillion/lasm/actions/runs/51038510182",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-19T10:25:10Z",
+        "date": "2026-12-22T11:42:34Z",
         "conclusion": "failure"
       },
       "jobs": [
         {
           "name": "differential (dev)",
           "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50471876699/job/155735052204"
+          "url": "https://github.com/Millillion/lasm/actions/runs/51038510182/job/157581445014"
         },
         {
           "name": "differential (release)",
           "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50471876699/job/155735052394"
+          "url": "https://github.com/Millillion/lasm/actions/runs/51038510182/job/157581445060"
         }
       ]
     },
@@ -1513,18 +1520,18 @@
     },
     "coverage": {
       "run": {
-        "id": 50452123528,
-        "url": "https://github.com/Millillion/lasm/actions/runs/50452123528",
+        "id": 51000352721,
+        "url": "https://github.com/Millillion/lasm/actions/runs/51000352721",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-19T06:45:06Z",
+        "date": "2026-12-22T07:56:47Z",
         "conclusion": "failure"
       },
       "jobs": [
         {
           "name": "unit / unit",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/50452123528/job/155672467446",
+          "url": "https://github.com/Millillion/lasm/actions/runs/51000352721/job/157451847861",
           "lines": 98.29,
           "branches": 96.98,
           "functions": 97.97,
@@ -1537,9 +1544,9 @@
     },
     "campaigns": {
       "nights": 0,
-      "endedOn": "2026-12-19",
-      "why": "differential.yml failure; fuzz.yml failure; fuzz.yml failure; dst-nightly.yml failure",
-      "run": "https://github.com/Millillion/lasm/actions/runs/50471876699"
+      "endedOn": "2026-12-22",
+      "why": "differential.yml failure; fuzz.yml failure; dst-nightly.yml failure",
+      "run": "https://github.com/Millillion/lasm/actions/runs/51038510182"
     },
     "apps": [
       {
@@ -1782,7 +1789,7 @@
       "item": 1,
       "name": "Platforms",
       "status": "not met",
-      "measured": "0 of 13 platforms at L3 (not: Node.js 24+ at L1, Bun / Deno at L1, Cloudflare Workers at L1, Vercel Functions / Vercel Edge at L1, Netlify Functions / Netlify Edge at L1, Deno Deploy at L1, Supabase Edge Functions at no level, AWS Lambda at no level, Azure Functions at L1, Google Cloud Functions at L1, Fastly Compute at L1, WASI / wasi-http / Spin at L1, Browsers at L1)"
+      "measured": "0 of 13 platforms at L3 (not: Node.js 24+ at L1, Bun / Deno at L0, Cloudflare Workers at L1, Vercel Functions / Vercel Edge at L1, Netlify Functions / Netlify Edge at L1, Deno Deploy at L1, Supabase Edge Functions at no level, AWS Lambda at no level, Azure Functions at L1, Google Cloud Functions at L1, Fastly Compute at L1, WASI / wasi-http / Spin at L1, Browsers at L1)"
     },
     {
       "item": 2,
@@ -1800,13 +1807,13 @@
       "item": 4,
       "name": "Campaigns",
       "status": "observed",
-      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-19: differential.yml failure; fuzz.yml failure; fuzz.yml failure; dst-nightly.yml failure"
+      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-22: differential.yml failure; fuzz.yml failure; dst-nightly.yml failure"
     },
     {
       "item": 5,
       "name": "Flakes",
       "status": "met",
-      "measured": "no test is quarantined, and none was since 2026-12-07 (test/quarantine.json's git history)"
+      "measured": "no test is quarantined, and none was since 2026-12-08 (test/quarantine.json's git history)"
     },
     {
       "item": 6,
