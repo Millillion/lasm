@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "about": "Lasm test evidence (scripts/evidence/page.mjs). \"ci\" holds what CI measured, read from the GitHub API at generatedAt; \"repository\" holds what is recorded in the repository and checked by CI on every change. Rendered as content/learn/test-evidence.md.",
-  "generatedAt": "2026-12-30T17:57:26.303Z",
+  "generatedAt": "2026-12-31T18:05:13.756Z",
   "repository": "Millillion/lasm",
-  "commit": "bb463a6bc3cb1eb8dc33ea6adaf75d9059423b98",
+  "commit": "99fff73546b9526f6840b1c2b16f65d25247395d",
   "repository_facts": {
     "platformLevels": {
       "L0": "It builds",
@@ -303,7 +303,7 @@
     "quarantine": [],
     "quarantineHistory": {
       "days": 14,
-      "since": "2026-12-16",
+      "since": "2026-12-17",
       "commits": 0,
       "entries": []
     },
@@ -359,21 +359,21 @@
             "level": "L0",
             "workflow": "release-checks.yml",
             "job": "^candidate / platform / build on ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "release-checks.yml",
             "job": "^candidate / templates / templates ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "release-checks.yml",
             "job": "^candidate / (linux|darwin|windows)-[a-z0-9]+ / installed$",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
@@ -381,41 +381,41 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit.yml",
             "job": "^API on Node ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222453"
           },
           {
             "level": "L3",
             "workflow": "conduit.yml",
             "job": "^(API|E2E) on Node",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222453"
           },
           {
             "level": "L3",
             "workflow": "ledger.yml",
             "job": "^Differential test against TigerBeetle",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45555993861"
           },
           {
             "level": "L3",
             "workflow": "folio-nightly.yml",
             "job": "^fuzz$",
-            "why": "newest run is 33 days old",
+            "why": "newest run is 34 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/46005532312"
           },
           {
             "level": "L3",
             "workflow": "porter-nightly.yml",
             "job": "^40 minutes of fuzzing$",
-            "why": "newest run is 33 days old",
+            "why": "newest run is 34 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/46004196114"
           }
         ]
@@ -435,7 +435,7 @@
             "level": "L0",
             "workflow": "release-checks.yml",
             "job": "^edge / Bun and Deno ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
@@ -443,27 +443,27 @@
             "workflow": "bun-deno-published.yml",
             "job": "^Published packages with Bun and Deno ",
             "why": "Published packages with Bun and Deno darwin-arm64: cancelled",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52797047469"
+            "run": "https://github.com/Millillion/lasm/actions/runs/53005511242"
           },
           {
             "level": "L2",
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit.yml",
             "job": "^API on Bun ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222453"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno 2\\.",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -483,14 +483,14 @@
             "level": "L0",
             "workflow": "release-checks.yml",
             "job": "^edge / workers$",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "release-checks.yml",
             "job": "^fullstack / Workers ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
@@ -498,34 +498,34 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit.yml",
             "job": "^API on Cloudflare Workers ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222453"
           },
           {
             "level": "L3",
             "workflow": "conduit.yml",
             "job": "^(API|E2E) on Cloudflare Workers ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222453"
           },
           {
             "level": "L3",
             "workflow": "folio-nightly.yml",
             "job": "^fuzz-workers$",
-            "why": "newest run is 33 days old",
+            "why": "newest run is 34 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/46005532312"
           },
           {
             "level": "L3",
             "workflow": "porter-nightly.yml",
             "job": "^40 minutes of fuzzing on Cloudflare Workers$",
-            "why": "newest run is 33 days old",
+            "why": "newest run is 34 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/46004196114"
           }
         ]
@@ -545,14 +545,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Vercel (Functions|Edge) ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Vercel (Functions|Edge) ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
@@ -560,13 +560,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Vercel (Functions|Edge) ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -586,14 +586,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Netlify (Functions|Edge) ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Netlify (Functions|Edge) ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
@@ -601,13 +601,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Netlify (Functions|Edge) ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -627,14 +627,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno Deploy ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno Deploy ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
@@ -642,13 +642,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Deno Deploy ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -668,14 +668,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Supabase Edge Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Supabase Edge Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
@@ -683,13 +683,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Supabase Edge Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -724,13 +724,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^AWS Lambda ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -750,14 +750,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Azure Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Azure Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
@@ -765,13 +765,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Azure Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -791,14 +791,14 @@
             "level": "L0",
             "workflow": "conduit-platforms.yml",
             "job": "^Google Cloud Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
             "level": "L1",
             "workflow": "conduit-platforms.yml",
             "job": "^Google Cloud Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           },
           {
@@ -806,13 +806,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Google Cloud Functions ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -832,14 +832,14 @@
             "level": "L0",
             "workflow": "release-checks.yml",
             "job": "^fullstack / Fastly ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "release-checks.yml",
             "job": "^fullstack / Fastly ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
@@ -847,13 +847,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^Fastly Compute ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -873,21 +873,21 @@
             "level": "L0",
             "workflow": "release-checks.yml",
             "job": "^wasi / wasi$",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "release-checks.yml",
             "job": "^wasi / wasi$",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "folio.yml",
             "job": "^The folio command on WASI ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45554500419"
           },
           {
@@ -895,13 +895,13 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L2",
             "workflow": "conduit-platforms.yml",
             "job": "^(wasi-http|Spin) ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222449"
           }
         ]
@@ -921,21 +921,21 @@
             "level": "L0",
             "workflow": "release-checks.yml",
             "job": "^browser / build$",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "release-checks.yml",
             "job": "^browser / (chromium|firefox|webkit) on ",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
             "level": "L1",
             "workflow": "release-checks.yml",
             "job": "^ui / ui$",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45532768265"
           },
           {
@@ -943,20 +943,20 @@
             "workflow": "differential.yml",
             "job": "^differential \\(release\\)$",
             "why": "differential (release): failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
           },
           {
             "level": "L3",
             "workflow": "conduit.yml",
             "job": "^E2E on Node, (chromium|firefox|webkit)$",
-            "why": "newest run is 35 days old",
+            "why": "newest run is 36 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/45556222453"
           },
           {
             "level": "L3",
             "workflow": "folio-nightly.yml",
             "job": "^fuzz-(chromium|firefox|webkit)$",
-            "why": "newest run is 33 days old",
+            "why": "newest run is 34 days old",
             "run": "https://github.com/Millillion/lasm/actions/runs/46005532312"
           },
           {
@@ -964,7 +964,7 @@
             "workflow": "dst-nightly.yml",
             "job": "^ledger on headless (Chromium|Firefox|WebKit), random seeds$",
             "why": "ledger on headless WebKit, random seeds: failure",
-            "run": "https://github.com/Millillion/lasm/actions/runs/52735111033"
+            "run": "https://github.com/Millillion/lasm/actions/runs/52954348695"
           }
         ]
       }
@@ -1053,11 +1053,11 @@
         "workflow": "ci-nightly.yml",
         "what": "the release suites: unit, browser, edge, Bun/Deno, WASI, UI, fullstack, dev loop, Lasm.JS stress",
         "run": {
-          "id": 52705942461,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52705942461",
+          "id": 52926518033,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52926518033",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T08:20:54Z",
+          "date": "2026-12-31T08:20:03Z",
           "conclusion": "failure"
         }
       },
@@ -1066,11 +1066,11 @@
         "workflow": "nightly.yml",
         "what": "the upstream Lean suite and the ecosystem",
         "run": {
-          "id": 52778451792,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52778451792",
+          "id": 52989599685,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52989599685",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T15:31:26Z",
+          "date": "2026-12-31T15:37:25Z",
           "conclusion": "failure"
         }
       },
@@ -1079,11 +1079,11 @@
         "workflow": "differential.yml",
         "what": "60-minute differential campaigns, both profiles; macOS jobs",
         "run": {
-          "id": 52739009113,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52739009113",
+          "id": 52957843081,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52957843081",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T12:09:47Z",
+          "date": "2026-12-31T12:23:02Z",
           "conclusion": "failure"
         }
       },
@@ -1092,11 +1092,11 @@
         "workflow": "fuzz.yml",
         "what": "boundary fuzzing campaigns",
         "run": {
-          "id": 52721119219,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219",
+          "id": 52940229376,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T10:00:05Z",
+          "date": "2026-12-31T10:03:47Z",
           "conclusion": "failure"
         }
       },
@@ -1105,11 +1105,11 @@
         "workflow": "mutation.yml",
         "what": "mutation testing of every module",
         "run": {
-          "id": 52756265088,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088",
+          "id": 52972933011,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T14:24:23Z",
+          "date": "2026-12-31T14:22:16Z",
           "conclusion": "success"
         }
       },
@@ -1118,11 +1118,11 @@
         "workflow": "dst-nightly.yml",
         "what": "deterministic simulation of the example apps, random seeds",
         "run": {
-          "id": 52735111033,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033",
+          "id": 52954348695,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T11:26:39Z",
+          "date": "2026-12-31T11:45:14Z",
           "conclusion": "failure"
         }
       },
@@ -1131,11 +1131,11 @@
         "workflow": "bridge-verification.yml",
         "what": "host bridge: model and schedule fuzzing on four platforms",
         "run": {
-          "id": 52733579473,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52733579473",
+          "id": 52951788506,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52951788506",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T11:33:33Z",
+          "date": "2026-12-31T11:46:41Z",
           "conclusion": "failure"
         }
       },
@@ -1144,11 +1144,11 @@
         "workflow": "tooling.yml",
         "what": "tooling metamorphic builds and fault injection",
         "run": {
-          "id": 52753152542,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52753152542",
+          "id": 52969434220,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52969434220",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T13:07:48Z",
+          "date": "2026-12-31T13:23:27Z",
           "conclusion": "success"
         }
       },
@@ -1157,11 +1157,11 @@
         "workflow": "folio-nightly.yml",
         "what": "Folio campaign",
         "run": {
-          "id": 52739743322,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52739743322",
+          "id": 52958264580,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52958264580",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T11:24:08Z",
+          "date": "2026-12-31T11:42:36Z",
           "conclusion": "success"
         }
       },
@@ -1170,11 +1170,11 @@
         "workflow": "porter-nightly.yml",
         "what": "Porter campaign",
         "run": {
-          "id": 52738375390,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52738375390",
+          "id": 52957137451,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52957137451",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T11:15:50Z",
+          "date": "2026-12-31T11:34:17Z",
           "conclusion": "success"
         }
       },
@@ -1183,11 +1183,11 @@
         "workflow": "tandem-nightly.yml",
         "what": "Tandem campaign",
         "run": {
-          "id": 52754104123,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52754104123",
+          "id": 52970736035,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52970736035",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T12:54:26Z",
+          "date": "2026-12-31T13:12:21Z",
           "conclusion": "success"
         }
       },
@@ -1196,11 +1196,11 @@
         "workflow": "installation-confidence.yml",
         "what": "cold installation on every platform",
         "run": {
-          "id": 52733108424,
-          "url": "https://github.com/Millillion/lasm/actions/runs/52733108424",
+          "id": 52951189299,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52951189299",
           "event": "schedule",
           "branch": "main",
-          "date": "2026-12-30T11:24:59Z",
+          "date": "2026-12-31T11:30:22Z",
           "conclusion": "success"
         }
       },
@@ -1233,117 +1233,54 @@
     ],
     "mutation": {
       "run": {
-        "id": 52756265088,
-        "url": "https://github.com/Millillion/lasm/actions/runs/52756265088",
+        "id": 52972933011,
+        "url": "https://github.com/Millillion/lasm/actions/runs/52972933011",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-30T14:24:23Z",
+        "date": "2026-12-31T14:22:16Z",
         "conclusion": "success"
       },
       "modules": [
         {
           "name": "module (host-bridge)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586711",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240490",
           "module": "host-bridge",
           "score": 96.6,
           "mutants": 895,
           "threshold": 96
         },
         {
-          "name": "module (downloads)",
+          "name": "module (edge-glue)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586712",
-          "module": "downloads",
-          "score": 89.7,
-          "mutants": 2408,
-          "threshold": 89
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240508",
+          "module": "edge-glue",
+          "score": 97.1,
+          "mutants": 1355,
+          "threshold": 97
         },
         {
-          "name": "module (serverless)",
+          "name": "module (dev)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586713",
-          "module": "serverless",
-          "score": 89.8,
-          "mutants": 845,
-          "threshold": 88
-        },
-        {
-          "name": "module (tar)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586731",
-          "module": "tar",
-          "score": 90.6,
-          "mutants": 870,
-          "threshold": 90
-        },
-        {
-          "name": "module (ui-dom)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586737",
-          "module": "ui-dom",
-          "score": 94.1,
-          "mutants": 749,
-          "threshold": 93
-        },
-        {
-          "name": "module (target-link)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586749",
-          "module": "target-link",
-          "score": 91.1,
-          "mutants": 2184,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240511",
+          "module": "dev",
+          "score": 91.9,
+          "mutants": 1621,
           "threshold": 91
         },
         {
-          "name": "module (build-service)",
+          "name": "module (downloads)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586761",
-          "module": "build-service",
-          "score": 94.3,
-          "mutants": 464,
-          "threshold": 94
-        },
-        {
-          "name": "module (node-serve)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586767",
-          "module": "node-serve",
-          "score": 80.6,
-          "mutants": 392,
-          "threshold": 80
-        },
-        {
-          "name": "module (toolchains)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586789",
-          "module": "toolchains",
-          "score": 89.3,
-          "mutants": 1676,
-          "threshold": 89
-        },
-        {
-          "name": "module (application-output)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586794",
-          "module": "application-output",
-          "score": 92.2,
-          "mutants": 2155,
-          "threshold": 92
-        },
-        {
-          "name": "module (edge-build)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586805",
-          "module": "edge-build",
-          "score": 90.1,
-          "mutants": 1200,
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240519",
+          "module": "downloads",
+          "score": 89.8,
+          "mutants": 2408,
           "threshold": 89
         },
         {
           "name": "module (link-driver)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586806",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240521",
           "module": "link-driver",
           "score": 93,
           "mutants": 3288,
@@ -1352,332 +1289,395 @@
         {
           "name": "module (init)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586833",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240526",
           "module": "init",
           "score": 97.7,
           "mutants": 965,
           "threshold": 97
         },
         {
-          "name": "module (edge-glue)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586840",
-          "module": "edge-glue",
-          "score": 97.1,
-          "mutants": 1355,
-          "threshold": 97
-        },
-        {
-          "name": "module (native-files)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586865",
-          "module": "native-files",
-          "score": 88.5,
-          "mutants": 1805,
-          "threshold": 88
-        },
-        {
-          "name": "module (cli)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586871",
-          "module": "cli",
-          "score": 95.8,
-          "mutants": 1722,
-          "threshold": 95
-        },
-        {
-          "name": "module (application-sources)",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586873",
-          "module": "application-sources",
-          "score": 85,
-          "mutants": 4006,
-          "threshold": 85
-        },
-        {
           "name": "module (notices)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586880",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240536",
           "module": "notices",
           "score": 91.5,
           "mutants": 475,
           "threshold": 91
         },
         {
+          "name": "module (build-service)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240537",
+          "module": "build-service",
+          "score": 94.6,
+          "mutants": 464,
+          "threshold": 94
+        },
+        {
+          "name": "module (toolchains)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240538",
+          "module": "toolchains",
+          "score": 89.3,
+          "mutants": 1676,
+          "threshold": 89
+        },
+        {
+          "name": "module (node-serve)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240546",
+          "module": "node-serve",
+          "score": 80.6,
+          "mutants": 392,
+          "threshold": 80
+        },
+        {
+          "name": "module (serverless)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240548",
+          "module": "serverless",
+          "score": 89.8,
+          "mutants": 845,
+          "threshold": 88
+        },
+        {
+          "name": "module (target-link)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240559",
+          "module": "target-link",
+          "score": 91.2,
+          "mutants": 2184,
+          "threshold": 91
+        },
+        {
+          "name": "module (ui-dom)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240570",
+          "module": "ui-dom",
+          "score": 94.1,
+          "mutants": 749,
+          "threshold": 93
+        },
+        {
+          "name": "module (application-output)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240578",
+          "module": "application-output",
+          "score": 92.2,
+          "mutants": 2155,
+          "threshold": 92
+        },
+        {
+          "name": "module (tar)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240580",
+          "module": "tar",
+          "score": 90.7,
+          "mutants": 871,
+          "threshold": 90
+        },
+        {
           "name": "module (node-host)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586882",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240584",
           "module": "node-host",
           "score": 86,
-          "mutants": 3800,
+          "mutants": 3801,
           "threshold": 86
         },
         {
-          "name": "module (project-files)",
+          "name": "module (edge-build)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586883",
-          "module": "project-files",
-          "score": 100,
-          "mutants": 166,
-          "threshold": 100
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240595",
+          "module": "edge-build",
+          "score": 90.1,
+          "mutants": 1200,
+          "threshold": 89
         },
         {
-          "name": "module (dev)",
+          "name": "module (native-files)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586884",
-          "module": "dev",
-          "score": 91.9,
-          "mutants": 1621,
-          "threshold": 91
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240607",
+          "module": "native-files",
+          "score": 88.6,
+          "mutants": 1806,
+          "threshold": 88
+        },
+        {
+          "name": "module (cli)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240616",
+          "module": "cli",
+          "score": 95.8,
+          "mutants": 1722,
+          "threshold": 95
         },
         {
           "name": "module (browser)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285586891",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240630",
           "module": "browser",
           "score": 96.1,
           "mutants": 1334,
           "threshold": 96
         },
         {
+          "name": "module (application-sources)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240648",
+          "module": "application-sources",
+          "score": 85,
+          "mutants": 4006,
+          "threshold": 85
+        },
+        {
           "name": "module (wasi-build)",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52756265088/job/163285587131",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240652",
           "module": "wasi-build",
           "score": 95.7,
           "mutants": 937,
           "threshold": 95
+        },
+        {
+          "name": "module (project-files)",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52972933011/job/164013240663",
+          "module": "project-files",
+          "score": 100,
+          "mutants": 166,
+          "threshold": 100
         }
       ]
     },
     "fuzz": {
       "run": {
-        "id": 52721119219,
-        "url": "https://github.com/Millillion/lasm/actions/runs/52721119219",
+        "id": 52940229376,
+        "url": "https://github.com/Millillion/lasm/actions/runs/52940229376",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-30T10:00:05Z",
+        "date": "2026-12-31T10:03:47Z",
         "conclusion": "failure"
       },
       "targets": [
         {
-          "name": "Fuzz lasm-js-wire",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956038",
-          "seconds": 600,
-          "seed": 1181511691,
-          "runs": 185234,
-          "ok": true
-        },
-        {
-          "name": "Fuzz tar",
+          "name": "Fuzz ui-decode",
           "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956040",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361046",
           "seconds": 600,
-          "seed": 1181511691,
-          "runs": 26223,
+          "seed": 1400621848,
+          "runs": 77716,
           "ok": false
         },
         {
-          "name": "Fuzz cli-arguments",
+          "name": "Fuzz dev-proxy",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956046",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361057",
           "seconds": 600,
-          "seed": 1181511691,
-          "runs": 948580,
+          "seed": 1400621848,
+          "runs": 412546,
           "ok": true
         },
         {
           "name": "Fuzz ui-patch",
-          "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956055",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361072",
           "seconds": 600,
-          "seed": 1181511691,
-          "runs": null,
-          "ok": null
+          "seed": 1400621848,
+          "runs": 356721,
+          "ok": true
         },
         {
-          "name": "Fuzz project-files",
+          "name": "Fuzz cli-arguments",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956069",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361081",
           "seconds": 600,
-          "seed": 1181511691,
-          "runs": 103412,
+          "seed": 1400621848,
+          "runs": 956602,
+          "ok": true
+        },
+        {
+          "name": "Fuzz lasm-js-wire",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361082",
+          "seconds": 600,
+          "seed": 1400621848,
+          "runs": 193867,
           "ok": true
         },
         {
           "name": "Fuzz serverless-http",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956073",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361108",
           "seconds": 600,
-          "seed": 1181511691,
-          "runs": 249551,
+          "seed": 1400621848,
+          "runs": 252539,
           "ok": true
+        },
+        {
+          "name": "Fuzz tar",
+          "conclusion": "failure",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361110",
+          "seconds": 600,
+          "seed": 1400621848,
+          "runs": 166691,
+          "ok": false
+        },
+        {
+          "name": "Fuzz project-files",
+          "conclusion": "failure",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361111",
+          "seconds": 600,
+          "seed": 1400621848,
+          "runs": 109022,
+          "ok": false
         },
         {
           "name": "Fuzz lean-js-wire",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956147",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361178",
           "seconds": 600,
-          "seed": 1181511691,
-          "runs": 24419088,
+          "seed": 1400621848,
+          "runs": 13069905,
           "ok": true
-        },
-        {
-          "name": "Fuzz ui-decode",
-          "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956163",
-          "seconds": 600,
-          "seed": 1181511691,
-          "runs": 162421,
-          "ok": false
         },
         {
           "name": "Fuzz edge-request",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956168",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52940229376/job/163904361220",
           "seconds": 600,
-          "seed": 1181511691,
-          "runs": 76149,
-          "ok": true
-        },
-        {
-          "name": "Fuzz dev-proxy",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52721119219/job/163166956176",
-          "seconds": 600,
-          "seed": 1181511691,
-          "runs": 368741,
+          "seed": 1400621848,
+          "runs": 74135,
           "ok": true
         }
       ]
     },
     "dst": {
       "run": {
-        "id": 52735111033,
-        "url": "https://github.com/Millillion/lasm/actions/runs/52735111033",
+        "id": 52954348695,
+        "url": "https://github.com/Millillion/lasm/actions/runs/52954348695",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-30T11:26:39Z",
+        "date": "2026-12-31T11:45:14Z",
         "conclusion": "failure"
       },
       "apps": [
         {
-          "name": "tandem, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033/job/163214171686",
-          "phases": [
-            {
-              "seeds": 410,
-              "failing": 0
-            },
-            {
-              "seeds": 233,
-              "failing": 0
-            }
-          ],
-          "seeds": 643,
-          "failing": 0
-        },
-        {
           "name": "porter, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033/job/163214171702",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695/job/163951498916",
           "phases": [
             {
-              "seeds": 4530,
+              "seeds": 6131,
               "failing": 0
             },
             {
-              "seeds": 2377,
+              "seeds": 3257,
               "failing": 0
             }
           ],
-          "seeds": 6907,
-          "failing": 0
-        },
-        {
-          "name": "ledger on headless Firefox, random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033/job/163214171744",
-          "phases": [
-            {
-              "seeds": 445,
-              "failing": 0
-            }
-          ],
-          "seeds": 445,
-          "failing": 0
-        },
-        {
-          "name": "ledger on Cloudflare Workers (wrangler dev), random seeds",
-          "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033/job/163214171746",
-          "phases": [
-            {
-              "seeds": 674,
-              "failing": 0
-            }
-          ],
-          "seeds": 674,
+          "seeds": 9388,
           "failing": 0
         },
         {
           "name": "ledger, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033/job/163214171754",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695/job/163951498931",
           "phases": [
             {
-              "seeds": 7488,
+              "seeds": 5375,
               "failing": 0
             },
             {
-              "seeds": 5931,
+              "seeds": 4294,
               "failing": 0
             }
           ],
-          "seeds": 13419,
+          "seeds": 9669,
           "failing": 0
         },
         {
           "name": "ledger on headless WebKit, random seeds",
           "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033/job/163214171817"
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695/job/163951498970"
+        },
+        {
+          "name": "ledger on Cloudflare Workers (wrangler dev), random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695/job/163951499048",
+          "phases": [
+            {
+              "seeds": 663,
+              "failing": 0
+            }
+          ],
+          "seeds": 663,
+          "failing": 0
         },
         {
           "name": "ledger on headless Chromium, random seeds",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52735111033/job/163214171849",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695/job/163951499060",
           "phases": [
             {
-              "seeds": 507,
+              "seeds": 502,
               "failing": 0
             }
           ],
-          "seeds": 507,
+          "seeds": 502,
+          "failing": 0
+        },
+        {
+          "name": "ledger on headless Firefox, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695/job/163951499091",
+          "phases": [
+            {
+              "seeds": 337,
+              "failing": 0
+            }
+          ],
+          "seeds": 337,
+          "failing": 0
+        },
+        {
+          "name": "tandem, random seeds",
+          "conclusion": "success",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52954348695/job/163951499110",
+          "phases": [
+            {
+              "seeds": 485,
+              "failing": 0
+            },
+            {
+              "seeds": 307,
+              "failing": 0
+            }
+          ],
+          "seeds": 792,
           "failing": 0
         }
       ]
     },
     "differential": {
       "run": {
-        "id": 52739009113,
-        "url": "https://github.com/Millillion/lasm/actions/runs/52739009113",
+        "id": 52957843081,
+        "url": "https://github.com/Millillion/lasm/actions/runs/52957843081",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-30T12:09:47Z",
+        "date": "2026-12-31T12:23:02Z",
         "conclusion": "failure"
       },
       "jobs": [
         {
-          "name": "differential (release)",
-          "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52739009113/job/163228314276"
-        },
-        {
           "name": "differential (dev)",
           "conclusion": "failure",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52739009113/job/163228314317"
+          "url": "https://github.com/Millillion/lasm/actions/runs/52957843081/job/163964091221"
+        },
+        {
+          "name": "differential (release)",
+          "conclusion": "failure",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52957843081/job/163964091258"
         }
       ]
     },
@@ -1821,18 +1821,18 @@
     },
     "coverage": {
       "run": {
-        "id": 52705942461,
-        "url": "https://github.com/Millillion/lasm/actions/runs/52705942461",
+        "id": 52926518033,
+        "url": "https://github.com/Millillion/lasm/actions/runs/52926518033",
         "event": "schedule",
         "branch": "main",
-        "date": "2026-12-30T08:20:54Z",
+        "date": "2026-12-31T08:20:03Z",
         "conclusion": "failure"
       },
       "jobs": [
         {
           "name": "unit / unit",
           "conclusion": "success",
-          "url": "https://github.com/Millillion/lasm/actions/runs/52705942461/job/163116362826",
+          "url": "https://github.com/Millillion/lasm/actions/runs/52926518033/job/163858936945",
           "lines": 98.29,
           "branches": 96.98,
           "functions": 97.97,
@@ -1845,9 +1845,9 @@
     },
     "campaigns": {
       "nights": 0,
-      "endedOn": "2026-12-30",
+      "endedOn": "2026-12-31",
       "why": "differential.yml failure; fuzz.yml failure; dst-nightly.yml failure",
-      "run": "https://github.com/Millillion/lasm/actions/runs/52739009113"
+      "run": "https://github.com/Millillion/lasm/actions/runs/52957843081"
     },
     "apps": [
       {
@@ -1858,130 +1858,130 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "conduit.yml /^API on Node 24$/: newest run is 35 days old",
-              "conduit.yml /^API on Node 26\\./: newest run is 35 days old",
-              "conduit.yml /^E2E on Node, /: newest run is 35 days old"
+              "conduit.yml /^API on Node 24$/: newest run is 36 days old",
+              "conduit.yml /^API on Node 26\\./: newest run is 36 days old",
+              "conduit.yml /^E2E on Node, /: newest run is 36 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "conduit.yml /^API on Bun /: newest run is 35 days old",
-              "conduit.yml /^E2E on Bun /: newest run is 35 days old"
+              "conduit.yml /^API on Bun /: newest run is 36 days old",
+              "conduit.yml /^E2E on Bun /: newest run is 36 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Deno 2\\./: newest run is 35 days old"
+              "conduit-platforms.yml /^Deno 2\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Docker /: newest run is 35 days old"
+              "conduit-platforms.yml /^Docker /: newest run is 36 days old"
             ]
           },
           {
             "row": "AWS Lambda (.zip, `nodejs24.x`)",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^AWS Lambda \\.zip /: newest run is 35 days old"
+              "conduit-platforms.yml /^AWS Lambda \\.zip /: newest run is 36 days old"
             ]
           },
           {
             "row": "AWS Lambda (container image)",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^AWS Lambda container image /: newest run is 35 days old"
+              "conduit-platforms.yml /^AWS Lambda container image /: newest run is 36 days old"
             ]
           },
           {
             "row": "Vercel Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Vercel Functions /: newest run is 35 days old"
+              "conduit-platforms.yml /^Vercel Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Netlify Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Netlify Functions /: newest run is 35 days old"
+              "conduit-platforms.yml /^Netlify Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Azure Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Azure Functions /: newest run is 35 days old"
+              "conduit-platforms.yml /^Azure Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Google Cloud Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Google Cloud Functions /: newest run is 35 days old"
+              "conduit-platforms.yml /^Google Cloud Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "conduit.yml /^API on Cloudflare Workers /: newest run is 35 days old",
-              "conduit.yml /^E2E on Cloudflare Workers /: newest run is 35 days old"
+              "conduit.yml /^API on Cloudflare Workers /: newest run is 36 days old",
+              "conduit.yml /^E2E on Cloudflare Workers /: newest run is 36 days old"
             ]
           },
           {
             "row": "Vercel Edge",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Vercel Edge /: newest run is 35 days old"
+              "conduit-platforms.yml /^Vercel Edge /: newest run is 36 days old"
             ]
           },
           {
             "row": "Netlify Edge",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Netlify Edge /: newest run is 35 days old"
+              "conduit-platforms.yml /^Netlify Edge /: newest run is 36 days old"
             ]
           },
           {
             "row": "Deno Deploy",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Deno Deploy /: newest run is 35 days old"
+              "conduit-platforms.yml /^Deno Deploy /: newest run is 36 days old"
             ]
           },
           {
             "row": "Supabase Edge Functions",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Supabase Edge Functions /: newest run is 35 days old"
+              "conduit-platforms.yml /^Supabase Edge Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Fastly Compute",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Fastly Compute /: newest run is 35 days old"
+              "conduit-platforms.yml /^Fastly Compute /: newest run is 36 days old"
             ]
           },
           {
             "row": "wasi-http: wasmtime",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^wasi-http \\(wasmtime /: newest run is 35 days old"
+              "conduit-platforms.yml /^wasi-http \\(wasmtime /: newest run is 36 days old"
             ]
           },
           {
             "row": "wasi-http: Spin",
             "ok": false,
             "unmet": [
-              "conduit-platforms.yml /^Spin /: newest run is 35 days old"
+              "conduit-platforms.yml /^Spin /: newest run is 36 days old"
             ]
           }
         ]
@@ -1994,72 +1994,72 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "porter.yml /^Oracles and attacks on Node 24$/: newest run is 35 days old",
-              "porter.yml /^Oracles and attacks on Node 26\\./: newest run is 35 days old"
+              "porter.yml /^Oracles and attacks on Node 24$/: newest run is 36 days old",
+              "porter.yml /^Oracles and attacks on Node 26\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Bun 1\\./: newest run is 35 days old"
+              "porter-platforms.yml /^Bun 1\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Deno 2\\./: newest run is 35 days old"
+              "porter-platforms.yml /^Deno 2\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Cloudflare Workers /: newest run is 35 days old"
+              "porter-platforms.yml /^Cloudflare Workers /: newest run is 36 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Docker /: newest run is 35 days old"
+              "porter-platforms.yml /^Docker /: newest run is 36 days old"
             ]
           },
           {
             "row": "AWS Lambda (.zip and container image)",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^AWS Lambda \\.zip /: newest run is 35 days old",
-              "porter-platforms.yml /^AWS Lambda container image /: newest run is 35 days old"
+              "porter-platforms.yml /^AWS Lambda \\.zip /: newest run is 36 days old",
+              "porter-platforms.yml /^AWS Lambda container image /: newest run is 36 days old"
             ]
           },
           {
             "row": "Vercel Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Vercel Functions /: newest run is 35 days old"
+              "porter-platforms.yml /^Vercel Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Netlify Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Netlify Functions /: newest run is 35 days old"
+              "porter-platforms.yml /^Netlify Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Azure Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Azure Functions /: newest run is 35 days old"
+              "porter-platforms.yml /^Azure Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Google Cloud Functions",
             "ok": false,
             "unmet": [
-              "porter-platforms.yml /^Google Cloud Functions /: newest run is 35 days old"
+              "porter-platforms.yml /^Google Cloud Functions /: newest run is 36 days old"
             ]
           }
         ]
@@ -2072,36 +2072,36 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "tandem.yml /^Protocol, Yjs and simulation on Node 24$/: newest run is 35 days old",
-              "tandem.yml /^Protocol, Yjs and simulation on Node 26\\./: newest run is 35 days old"
+              "tandem.yml /^Protocol, Yjs and simulation on Node 24$/: newest run is 36 days old",
+              "tandem.yml /^Protocol, Yjs and simulation on Node 26\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Bun 1\\./: newest run is 35 days old"
+              "tandem-platforms.yml /^Bun 1\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Deno 2\\./: newest run is 35 days old"
+              "tandem-platforms.yml /^Deno 2\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Cloudflare Workers /: newest run is 35 days old"
+              "tandem-platforms.yml /^Cloudflare Workers /: newest run is 36 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "tandem-platforms.yml /^Docker /: newest run is 35 days old"
+              "tandem-platforms.yml /^Docker /: newest run is 36 days old"
             ]
           }
         ]
@@ -2114,80 +2114,80 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "ledger.yml /^API and bank workload on Node 24$/: newest run is 35 days old",
-              "ledger.yml /^API and bank workload on Node 26\\./: newest run is 35 days old",
-              "ledger.yml /^Differential test against TigerBeetle /: newest run is 35 days old"
+              "ledger.yml /^API and bank workload on Node 24$/: newest run is 36 days old",
+              "ledger.yml /^API and bank workload on Node 26\\./: newest run is 36 days old",
+              "ledger.yml /^Differential test against TigerBeetle /: newest run is 36 days old"
             ]
           },
           {
             "row": "Bun 1.4.4",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Bun 1\\./: newest run is 35 days old"
+              "ledger-platforms.yml /^Bun 1\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Deno 2.9.6",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Deno 2\\./: newest run is 35 days old"
+              "ledger-platforms.yml /^Deno 2\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Cloudflare Workers /: newest run is 35 days old"
+              "ledger-platforms.yml /^Cloudflare Workers /: newest run is 36 days old"
             ]
           },
           {
             "row": "Docker",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Docker /: newest run is 35 days old"
+              "ledger-platforms.yml /^Docker /: newest run is 36 days old"
             ]
           },
           {
             "row": "AWS Lambda (.zip and container image)",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^AWS Lambda \\.zip /: newest run is 35 days old",
-              "ledger-platforms.yml /^AWS Lambda container image /: newest run is 35 days old"
+              "ledger-platforms.yml /^AWS Lambda \\.zip /: newest run is 36 days old",
+              "ledger-platforms.yml /^AWS Lambda container image /: newest run is 36 days old"
             ]
           },
           {
             "row": "Vercel Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Vercel Functions /: newest run is 35 days old"
+              "ledger-platforms.yml /^Vercel Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Netlify Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Netlify Functions /: newest run is 35 days old"
+              "ledger-platforms.yml /^Netlify Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Azure Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Azure Functions /: newest run is 35 days old"
+              "ledger-platforms.yml /^Azure Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "Google Cloud Functions",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^Google Cloud Functions /: newest run is 35 days old"
+              "ledger-platforms.yml /^Google Cloud Functions /: newest run is 36 days old"
             ]
           },
           {
             "row": "WASI (the auditor)",
             "ok": false,
             "unmet": [
-              "ledger-platforms.yml /^The journal auditor on WASI /: newest run is 35 days old"
+              "ledger-platforms.yml /^The journal auditor on WASI /: newest run is 36 days old"
             ]
           }
         ]
@@ -2200,46 +2200,46 @@
             "row": "Node 24 and 26",
             "ok": false,
             "unmet": [
-              "folio.yml /^The folio command on Node 24$/: newest run is 35 days old",
-              "folio.yml /^The folio command on Node 26\\./: newest run is 35 days old",
-              "folio.yml /^CommonMark examples and commonmark\\.js on Node 24$/: newest run is 35 days old",
-              "folio.yml /^CommonMark examples and commonmark\\.js on Node 26\\./: newest run is 35 days old"
+              "folio.yml /^The folio command on Node 24$/: newest run is 36 days old",
+              "folio.yml /^The folio command on Node 26\\./: newest run is 36 days old",
+              "folio.yml /^CommonMark examples and commonmark\\.js on Node 24$/: newest run is 36 days old",
+              "folio.yml /^CommonMark examples and commonmark\\.js on Node 26\\./: newest run is 36 days old"
             ]
           },
           {
             "row": "WASI: wasmtime 49.0.4, wasmer 7.4.2, `node:wasi`",
             "ok": false,
             "unmet": [
-              "folio.yml /^The folio command on WASI /: newest run is 35 days old",
-              "folio-platforms.yml /^The 652 CommonMark examples on WASI /: newest run is 35 days old"
+              "folio.yml /^The folio command on WASI /: newest run is 36 days old",
+              "folio-platforms.yml /^The 652 CommonMark examples on WASI /: newest run is 36 days old"
             ]
           },
           {
             "row": "Fastly Compute",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^Fastly Compute /: newest run is 35 days old"
+              "folio-platforms.yml /^Fastly Compute /: newest run is 36 days old"
             ]
           },
           {
             "row": "Cloudflare Workers",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^Cloudflare Workers /: newest run is 35 days old"
+              "folio-platforms.yml /^Cloudflare Workers /: newest run is 36 days old"
             ]
           },
           {
             "row": "Deno Deploy",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^Deno Deploy's build /: newest run is 35 days old"
+              "folio-platforms.yml /^Deno Deploy's build /: newest run is 36 days old"
             ]
           },
           {
             "row": "Browsers: Chromium, Firefox, WebKit",
             "ok": false,
             "unmet": [
-              "folio-platforms.yml /^The 652 CommonMark examples in headless /: newest run is 35 days old"
+              "folio-platforms.yml /^The 652 CommonMark examples in headless /: newest run is 36 days old"
             ]
           }
         ]
@@ -2269,13 +2269,13 @@
       "item": 4,
       "name": "Campaigns",
       "status": "observed",
-      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-30: differential.yml failure; fuzz.yml failure; dst-nightly.yml failure"
+      "measured": "0 of 30 consecutive clean nights of `differential.yml`, `fuzz.yml`, `dst-nightly.yml`; ended on 2026-12-31: differential.yml failure; fuzz.yml failure; dst-nightly.yml failure"
     },
     {
       "item": 5,
       "name": "Flakes",
       "status": "met",
-      "measured": "no test is quarantined, and none was since 2026-12-16 (test/quarantine.json's git history)"
+      "measured": "no test is quarantined, and none was since 2026-12-17 (test/quarantine.json's git history)"
     },
     {
       "item": 6,
